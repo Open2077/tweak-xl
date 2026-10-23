@@ -1,5 +1,8 @@
 # TweakXL
 
+> **Open77 fork:** this branch (`open77/cyberpunk-2.5`) is an unofficial port of TweakXL 1.11.5 to Cyberpunk 2077 2.5.
+> What changed, what works and the known limit: [OPEN77-2.5.md](OPEN77-2.5.md). Not supported by psiberx.
+
 TweakXL is a modding tool and a framework to create mods that modify TweakDB, 
 a proprietary database of REDengine 4, 
 containing essential information about game entities and behavior.

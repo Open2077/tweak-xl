@@ -35,6 +35,8 @@ else
 end
 
 add_requires("hopscotch-map", "minhook", "spdlog", "tiltedcore", "yaml-cpp")
+-- mimalloc 3.x dropped mi_malloc_size, which TiltedCore's MimallocAllocator still links against.
+add_requireconfs("tiltedcore.mimalloc", {override = true, version = "2.1.7"})
 
 target("TweakXL")
     set_default(true)

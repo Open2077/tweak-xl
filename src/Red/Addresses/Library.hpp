@@ -15,5 +15,7 @@ constexpr uint32_t TweakDB_Load = 63182599; // game::data::TweakDB::LoadOptimize
 constexpr uint32_t TweakDB_TryLoad = 464332086;
 constexpr uint32_t TweakDB_CreateRecord = 838931066; // game::data::AddRecord
 
-constexpr uint32_t TweakDBID_Derive = 326438016;
+// Cyberpunk 2.51 inlined the (base*, out*, const char*) derive wrapper (2.5: 326438016) into its callers; they now
+// call the derive it wrapped, (out*, const {ptr, len}*, base by value), which was the same function in 2.5.
+constexpr uint32_t TweakDBID_Derive = 4128708098;
 }

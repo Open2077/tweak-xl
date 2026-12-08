@@ -60,7 +60,7 @@ enum class GameVersion : int32_t
     CP77_Patch_2_5 = 2500,
     CP77_Patch_2_5_Development = 2599,
     CP77_Patch_2_5_Hotfix1 = 2510,
-    Current = 2500,
+    Current = 2510,
 };
 } // namespace game
 using gameGameVersion = game::GameVersion;
